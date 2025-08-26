@@ -27,6 +27,7 @@ export default function RootLayout({ children }) {
 
         <Navbar/>
         <main className="h-screen max-h-[600px]">
+         
            {children}
         </main>
         <Footer/>

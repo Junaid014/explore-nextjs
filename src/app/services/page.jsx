@@ -1,6 +1,6 @@
 import React from 'react';
 
-const page = () => {
+const ServicesPage = () => {
        return (
               <div>
                      this is services Page
@@ -8,4 +8,4 @@ const page = () => {
        );
 };
 
-export default page;
+export default ServicesPage;

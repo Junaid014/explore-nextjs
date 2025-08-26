@@ -1,11 +1,15 @@
+import Link from 'next/link';
 import React from 'react';
 
-const Page = () => {
+const AboutPage = () => {
        return (
               <div>
-                     this is about page
+                    <p> this is about page</p>
+                    <Link href="/about/address">
+                    Address
+                    </Link>
               </div>
        );
 };
 
-export default Page;
+export default AboutPage;
