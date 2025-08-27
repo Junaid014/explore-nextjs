@@ -1,7 +1,7 @@
 export default function AddressPage(){
     return (
         <div>
-              <p>This is address page</p>
+              <p className='text-center mt-30'>This is address page</p>
         </div>
     );
 }

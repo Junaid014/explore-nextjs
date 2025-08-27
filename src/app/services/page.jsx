@@ -3,7 +3,7 @@ import React from 'react';
 const ServicesPage = () => {
        return (
               <div>
-                     this is services Page
+                    <p className='text-center mt-30'> this is services Page</p>
               </div>
        );
 };
